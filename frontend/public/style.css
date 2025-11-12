@@ -1,0 +1,64 @@
+/* Estilo general */
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#messages {
+  height: 400px;
+  overflow-y: auto;
+  background: var(--chat-bg);
+}
+
+/* Mensajes */
+.message {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 75%;
+  word-wrap: break-word;
+}
+
+.sent {
+  background-color: var(--sent-bg);
+  color: var(--sent-color);
+  margin-left: auto;
+  text-align: right;
+}
+
+.received {
+  background-color: var(--recv-bg);
+  color: var(--recv-color);
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Modo claro */
+body.light-mode {
+  --chat-bg: #f8f9fa;
+  --sent-bg: #0d6efd;
+  --sent-color: white;
+  --recv-bg: #e9ecef;
+  --recv-color: black;
+  background-color: white;
+  color: black;
+}
+
+/* Modo oscuro */
+body.dark-mode {
+  --chat-bg: #2c2c2c;
+  --sent-bg: #198754;
+  --sent-color: white;
+  --recv-bg: #444;
+  --recv-color: #f8f9fa;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* Scroll suave */
+#messages::-webkit-scrollbar {
+  width: 6px;
+}
+#messages::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 5px;
+}
